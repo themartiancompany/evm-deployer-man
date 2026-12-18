@@ -27,7 +27,7 @@
 # EVM Deployer manual
 
 The [EVM Deployer](
-  https://github.com/themartiancompany/evm-wallet)
+  https://evm-deployer.humaninstrumentalityproject.org)
 manuals.
 
 ## Installation
@@ -43,9 +43,9 @@ make \
 The program has officially been published on the
 the uncensorable
 [Ur](
-  https://github.com/themartiancompany/ur)
+  https://ur.humaninstrumentalityproject.org)
 user repository and application store as
-`libevm`.
+`evm-deployer`.
 The source code is published on the
 [Ethereum Virtual Machine File System](
   https://github.com/themartiancompany/evmfs)
@@ -55,24 +55,24 @@ To install it from there just type
 
 ```bash
 ur \
-  evm-wallet
+  evm-deployer
 ```
 
-A censorable HTTP Github mirror of the recipe published there,
+A censorable HTTP Github mirror of the universal recipe,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[evm-wallet-ur](
-  https://github.com/themartiancompany/libevm-ur).
+[evm-deployer-ur](
+  https://github.com/themartiancompany/evm-deployer-ur).
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
-A package has also been released on NPM as `evm-wallet.js` and
+A stub package has also been released on NPM as `evm-wallet.js` and
 can be installed with
 
 ```bash
 npm \
   install \
-    evm-wallet.js
+    evm-deployer.js
 ```
 
 ## License
