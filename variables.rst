@@ -7,31 +7,31 @@
      https://solidity-compiler.humaninstrumentalityproject.org/solidity-compiler.html
 .. |block| replace:: **block**
 .. _block:
-     https://evm-wallet.humaninstrumentalityproject.org/block.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/block.html
 .. |block-number| replace:: **block-number**
 .. _block-number:
-     https://evm-wallet.humaninstrumentalityproject.org/block-number.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/block-number.html
 .. |eoa-fingerprint| replace:: **eoa-fingerprint**
 .. _eoa-fingerprint:
-     https://evm-wallet.humaninstrumentalityproject.org/eoa-fingerprint.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/eoa-fingerprint.html
 .. |ether2wei| replace:: **ether2wei**
 .. _ether2wei:
-     https://evm-wallet.humaninstrumentalityproject.org/ether2wei.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/ether2wei.html
 .. |evm-wallet| replace:: **evm-wallet**
 .. _evm-wallet:
-     https://evm-wallet.humaninstrumentalityproject.org/evm-wallet.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/evm-wallet.html
 .. |evm-wallet.js| replace:: **evm-wallet.js**
 .. _evm-wallet.js:
-     https://evm-wallet.humaninstrumentalityproject.org/evm-wallet.js.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/evm-wallet.js.html
 .. |gas-balance| replace:: **gas-balance**
 .. _gas-balance:
-     https://evm-wallet.humaninstrumentalityproject.org/gas-balance.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/gas-balance.html
 .. |gas-transfer| replace:: **gas-transfer**
 .. _gas-transfer:
-     https://evm-wallet.humaninstrumentalityproject.org/gas-transfer.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/gas-transfer.html
 .. |mkseed| replace:: **mkseed**
 .. _mkseed:
-     https://evm-wallet.humaninstrumentalityproject.org/mkseed.html
+     https://evm-wallet.man.humaninstrumentalityproject.org/mkseed.html
 .. |erc20-token-send| replace:: **erc20-token-send**
 .. _erc20-token-send:
      https://erc20-tools.man.humaninstrumentalityproject.org/erc20-token-send.html
