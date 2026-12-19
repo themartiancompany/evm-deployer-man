@@ -20,7 +20,9 @@
    You should have received a copy of the GNU Affero General Public License
    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-
+.. role:: man(strong)
+.. role:: command(strong)
+.. role:: subcommand(strong)
 
 ==============
 evm-deployer
@@ -35,7 +37,7 @@ Ethereum Virtual Machine compatible networks Solidity smart contracts deployer
 Synopsis
 ========
 
-evm-deployer *[options]* *contract_file*
+:command:`evm-deployer` *[options]* *contract_file*
 
 Description
 ===========
@@ -64,70 +66,142 @@ consulted using *evm-chains-info*.
 Options
 =======
 
--o contract_output_file         Where to save a JSON representing
-                                the contract object resulting from
-                                the deployment. Specify only when
-                                deploying a single contract.
--x tx_deployment_output_file    Where to save a JSON representing
-                                the transaction object resulting from
-                                the deployment. Specify only when
-                                deploying a single contract.
--P                              Publishes the contract's source
-                                on the on-chain, network-neutral,
-                                network-independent, uncensorable
-                                EVM Contracts Source Index.
+-o contract-output-file
+
+  Where to save a JSON representing
+  the contract object resulting from
+  the deployment. Specify only when
+  deploying a single contract.
+
+-x tx-deployment-output-file
+
+  Where to save a JSON representing
+  the transaction object resulting from
+  the deployment. Specify only when
+  deploying a single contract.
+
+-P
+
+  Publishes the contract's source
+  on the on-chain, network-neutral,
+  network-independent, uncensorable
+  EVM Contracts Source Index.
 
 
 Contract options
 =================
--A contract_abi                 Contract ABI. Specify only when
-                                deploying a single contract.
--B contract_bytecode            Contract bytecode. Specify only
-                                when deploying a single contract.
--O contract_compiler_output     Contract compiler output. Specify
-                                only when deploying a single contract.
+-A contract-abi
+
+  Contract ABI. Specify only when
+  deploying a single contract.
+
+-B contract-bytecode
+
+  Contract bytecode. Specify only
+  when deploying a single contract.
+
+-O contract-compiler-output
+
+  Contract compiler output. Specify
+  only when deploying a single contract.
 
 
 Compiler options
 ==================
 
--b compiler_backend             It can be 'solc' or 'hardhat'.
-                                It will be the same for all the
-                                input contracts.
--C solc_version                 Solc version. It will be the same
-                                for all input contracts.
--e evm_version                  EVM version. It will be the same
-                                for all input contracts.
+-b compiler-backend
+
+  It can be *solc* or *hardhat*.
+  It will be the same for all the
+  input contracts.
+
+
+-C solc-version
+
+  Solc version. It will be the same
+  for all input contracts.
+
+  
+-e evm-version
+
+  EVM version. It will be the same
+  for all input contracts.
 
 
 Credentials options
 =====================
 
--N wallet_name                  EVM wallet name.
--w wallet_path                  Wallet path.
--p wallet_password              Wallet password.
--s wallet_seed                  Wallet seed path.
--k api_key                      Etherscan-like service key.
+-N wallet-name
+
+  EVM wallet name.
+
+
+-w wallet-path
+
+  Wallet path.
+
+
+-p wallet-password
+
+  Wallet password.
+
+
+-s wallet-seed
+
+  Wallet seed path.
+
+
+-k api-key-path
+
+  Etherscan-like service key.
+
 
 LibEVM options
 ===================
 
--n network                      EVM network name.
--r retries_max                  Maximum number of retries before
-                                failing.
--T call_timeout                 Maximum number of milliseconds before
-                                declaring the deploying failed.
--R rpc_selection                Target network RPC selection method.
+-n network
+
+  EVM network name.
+
+
+-r retries-max
+
+  Maximum number of retries before
+  failing.
+
+
+-T call-timeout
+
+  Maximum number of milliseconds before
+  declaring the deploying failed.
+
+
+-R rpc-selection
+
+  Target network RPC selection method.
 
 
 Application options
 =====================
 
--W cache_dir                    Work directory.
+-W cache-dir
 
--h                              Display help.
--c                              Enable color output.
--v                              Enable verbose output.
+  Work directory.
+
+
+-h
+
+  Display help.
+
+
+-c
+
+  Enable color output.
+
+
+-v
+
+  Enable verbose output.
 
 
 Copyright
@@ -138,8 +212,21 @@ Copyright Pellegrino Prevete. AGPL-3.0.
 See also
 ========
 
-* evm-wallet
-* evm-contract-call
-* solidity-compiler
+:man:`evm-wallet`
+
+  Ethereum Virtual Machine (EVM) compatible
+  networks' cryptocurrency wallet.
+
+:man:`evm-contract-call`
+
+  Runs smart contract functions as if they were
+  normal programs.
+
+
+:man:`solidity-compiler`
+
+  Easy to use, easy to write GNU Bash Solidity Compiler
+  with *solc* and *hardhat* backends.
+
 
 .. include:: variables.rst
